@@ -4,6 +4,8 @@
 <h2> DATABASE SCHEMA </h2>
 <div>
 -------------------------------------- vaccination-tracker-db-------------------------------------------
+</div>
+<div>
 drop table person;
 drop table family;
 drop table area;
@@ -59,7 +61,11 @@ ADD FOREIGN KEY (pin_code) REFERENCES area(pin_code);
 alter table person add foreign key (family_id) references family(family_id)
 alter table family add foreign key (pin_code) references area(pin_code)
 
+</div>
+<div>
 ----------------------------------------------Govt-Id-approver-Db----------------------------------------------------
+</div>
+<div>
 
 create table id_details (
  id int NOT NULL AUTO_INCREMENT,
@@ -71,9 +77,10 @@ create table id_details (
     PRIMARY KEY (id)
      )
 
-
-
----------------------------------------------User table for Authentication inside vaccination-tracker-db------------------------------------------------
+</div>
+<div>
+---------------------------------------------User table for Authentication inside vaccination-tracker-db------------------------------------------------ </div>
+<div>
 Create table users (id int PRIMARY KEY auto_increment, 
 					 username varchar(50) unique, 
                      pass_word varchar(50),
