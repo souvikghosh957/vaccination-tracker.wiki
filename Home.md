@@ -1,9 +1,8 @@
-Welcome to the vaccination-tracker wiki!
+<h1> Welcome to the vaccination-tracker wiki! </h1>
 
 
-DATABASE SCHEMA
-
-
+<h2> DATABASE SCHEMA </h2>
+<div>
 -------------------------------------- vaccination-tracker-db-------------------------------------------
 drop table person;
 drop table family;
@@ -82,7 +81,7 @@ Create table users (id int PRIMARY KEY auto_increment,
                      is_active boolean);
 
 
-
+</div>
 
 
 
