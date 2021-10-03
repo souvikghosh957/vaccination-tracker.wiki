@@ -79,7 +79,8 @@ create table id_details (
 
 </div>
 <div>
----------------------------------------------User table for Authentication inside vaccination-tracker-db------------------------------------------------ </div>
+------------------------------User table for Authentication inside vaccination-tracker-db-----------------------------------
+</div>
 <div>
 Create table users (id int PRIMARY KEY auto_increment, 
 					 username varchar(50) unique, 
