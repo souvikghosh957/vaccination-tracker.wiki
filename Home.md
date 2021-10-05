@@ -1,7 +1,7 @@
 <h1> Welcome to the vaccination-tracker wiki! </h1>
 
 
-<h2> DATABASE SCHEMA </h2>
+<h2> DATABASE SCRIPT</h2>
 <div>
 -------------------------------------- vaccination-tracker-db-------------------------------------------
 </div>
